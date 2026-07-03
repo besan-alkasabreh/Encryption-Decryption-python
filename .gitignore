@@ -1,0 +1,11 @@
+Storage-file.txt
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+*.spec
